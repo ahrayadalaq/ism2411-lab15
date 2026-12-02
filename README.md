@@ -2,4 +2,4 @@
 
 Ahraya Dalaq
 
-Run: 'python aggregate.py'
+Run: `python aggregate.py`
